@@ -1,0 +1,5 @@
+{
+  "name": "Quiz de Maths pour la 6ème",
+  "description": "Un quiz de mathématiques interactif pour aider les élèves à se préparer à leur entrée en 6ème, avec des questions générées par l'IA.",
+  "requestFramePermissions": []
+}
